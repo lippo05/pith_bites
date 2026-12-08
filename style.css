@@ -207,3 +207,7 @@ footer{background:var(--deep);color:var(--sand);padding:3.5rem 5vw 1.5rem;text-a
 
 /* move the small story photo further left */
 @media(min-width:861px){.story-photos .inset{left:-2.2rem}}
+
+/* full poster fits its box (no cropping) */
+.one{max-width:640px!important}
+.one .fit{display:block;width:100%;height:auto;max-height:none;object-fit:contain;border-radius:18px}
