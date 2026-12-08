@@ -191,3 +191,16 @@ footer{background:var(--deep);color:var(--sand);padding:3.5rem 5vw 1.5rem;text-a
 .sdg h4{margin:0;font-size:1.3rem;color:#fff}
 .sdg p{margin:0}
 .one{margin-top:2.5rem;max-width:520px!important}
+
+/* Our Story (photo with offset frame) */
+.story{background:#fff}
+.story-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:4rem;align-items:center;max-width:1150px}
+.story-text h2{margin-bottom:1rem}
+.story-lead{font-family:'Playfair Display',Georgia,serif;font-size:1.45rem;line-height:1.4;color:var(--bark);font-weight:700}
+.story-text p{max-width:52ch}
+.tagline{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--forest);font-weight:700;margin-top:1.5rem}
+.story-photos{position:relative;padding:0 0 3.5rem 3rem}
+.story-photos::before{content:"";position:absolute;inset:2rem 0 0 1.5rem;background:var(--sand);border-radius:14px;z-index:0}
+.story-photos .main{position:relative;z-index:1;width:100%;border-radius:14px;aspect-ratio:4/3;object-fit:cover;box-shadow:0 10px 30px rgba(74,51,38,.15)}
+.story-photos .inset{position:absolute;z-index:2;left:0;bottom:0;width:34%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;border:6px solid var(--forest);box-shadow:0 10px 24px rgba(0,0,0,.2)}
+@media(max-width:860px){.story-grid{grid-template-columns:1fr;gap:2rem}.story-photos{padding-left:1.5rem}}
